@@ -21,10 +21,6 @@ export function getDefaultConfig(projectId:string, title:string, structure:Struc
 		projectId,
 		dataset: 'production',
 
-		scheduledPublishing: {
-			enabled: false
-		},
-
 		plugins: [structureTool({
 			structure
 		})],
@@ -51,10 +47,6 @@ export function getConfigWithNetlify(projectId:string, title:string, structure:S
 
 		projectId,
 		dataset: 'production',
-
-		scheduledPublishing: {
-			enabled: false
-		},
 
 		plugins: [
 			structureTool({
